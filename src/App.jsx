@@ -3,6 +3,7 @@ import './App.css'
 import Header from './components/Header'
 import Home from './components/Home'
 import Skill from './components/Skill'
+import Education from './components/Education'
 function App() {
   return (
     <>
@@ -10,6 +11,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/skill" element={<Skill />} />
+        <Route path="/education" element={<Education />} />
       </Routes>
     </>
   )

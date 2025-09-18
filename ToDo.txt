@@ -1,9 +1,9 @@
 Özgeçmiş için fikir:
 
-* hakkımda - kısa özet bir paragraf
+* hakkımda - kısa özet bir paragraf +
 * kariyer hedefi- vizyon kısa 1-2 cümle + 
 * iletişim bilgileri - mail, linkedln, github, telefon, şehir/ülke
-* yetenekler - programlama dilleri, framework, araçlar... gibi yıldızlı seviyeler olabilir
+* yetenekler - programlama dilleri, framework, araçlar... gibi yıldızlı seviyeler olabilir +
 * projeler - açıklama, kullanılan teknolojiler, github linkleri ve ya canlı demo linkleri.
 * deneyim - şirket adı, pozisyon, tarih, kısa açıklama 
 * eğitim - üniversite, bölüm, mezuniyet yılı ortalama vs. belki lise.
