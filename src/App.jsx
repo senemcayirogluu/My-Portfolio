@@ -4,6 +4,8 @@ import Header from './components/Header'
 import Home from './components/Home'
 import Skill from './components/Skill'
 import Education from './components/Education'
+import Experience from './components/Experience'
+import Resume from './components/Resume'
 function App() {
   return (
     <>
@@ -12,6 +14,8 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/skill" element={<Skill />} />
         <Route path="/education" element={<Education />} />
+        <Route path="/experience" element={<Experience />} />
+        <Route path="/resume" element={<Resume />} />
       </Routes>
     </>
   )
