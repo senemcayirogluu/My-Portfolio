@@ -39,17 +39,20 @@ h1 {
 
 button {
   border-radius: 8px;
-  border: 1px solid transparent;
-  padding: 0.6em 1.2em;
+  border: 1px solid #081836;
+  padding: 0.3em 0.6em;
   font-size: 1em;
   font-weight: 500;
   font-family: inherit;
-  background-color: #1a1a1a;
+  background-color: #bfbd2d;
   cursor: pointer;
   transition: border-color 0.25s;
+  color: #eeeeee;
 }
 button:hover {
-  border-color: #646cff;
+  color: #eeeeee;
+  border-color: #bfbd2d;
+  background-color: gray;
 }
 button:focus,
 button:focus-visible {
@@ -62,9 +65,11 @@ button:focus-visible {
     background-color: #ffffff;
   }
   a:hover {
-   color:#bfbd2d;
+    color: #bfbd2d;
   }
   button {
-    background-color: #f9f9f9;
+    color: #eeeeee;
+    border-color: #081836;
+    background-color: #bfbd2d;
   }
 }

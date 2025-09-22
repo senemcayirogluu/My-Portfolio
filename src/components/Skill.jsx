@@ -21,7 +21,7 @@ function Skill() {
           <div className='mb-5'> 
             <p className="text-sm font-medium">Tailwind CSS</p>
             <div className="w-full bg-gray-200 rounded-full h-3">
-              <div className="bg-amber-500 h-3 rounded-full w-[50%]"></div>
+              <div className="bg-amber-500 h-3 rounded-full w-[60%]"></div>
             </div>
           </div>
           <div className='mb-5'>
@@ -34,6 +34,12 @@ function Skill() {
             <p className="text-sm font-medium">JavaScript</p>
             <div className="w-full bg-gray-200 rounded-full h-3">
               <div className="bg-fuchsia-500 h-3 rounded-full w-[70%]"></div>
+            </div>
+          </div>
+          <div className='mb-5'>
+            <p className="text-sm font-medium">TypeScript</p>
+            <div className="w-full bg-gray-200 rounded-full h-3">
+              <div className="bg-sky-500 h-3 rounded-full w-[30%]"></div>
             </div>
           </div>
           <div className='mb-5'>
@@ -63,7 +69,7 @@ function Skill() {
         </div>
 
         <div className='mt-10 max-w-md text-[#081836] text-lg flex-1 ml-10 font-medium font-serif'>
-          <p>Genel olarak front-end alanında daha deneyimli olup, özellikle React ile geliştirme yapmaya ağırlık veriyorum. Bunun yanında, back-end tarafında ASP.NET Core teknolojisiyle kendimi geliştirmeye devam ediyor ve full-stack becerilerimi güçlendirmeyi hedefliyorum. </p>
+          <p>Genel olarak front-end alanında daha deneyimli olup, ağırlıklı olarak React ile proje geliştiriyorum. Bunun yanı sıra, back-end tarafında ASP.NET Core teknolojisiyle kendimi geliştirmeye devam ediyor ve full-stack becerilerimi güçlendirmeyi hedefliyorum. </p>
         </div>
 
       </div>
