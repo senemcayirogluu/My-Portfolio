@@ -4,7 +4,7 @@ function Education() {
     return (
         <>
             <h1 className='text-[#bfbd2d] text-center mt-40 font-bold'>Eğitim</h1>
-            <div className='m-10 grid grid-cols-1 md:grid-cols-2 gap-20 justify-items-center'>
+            <div className='m-10 grid grid-cols-1 md:grid-cols-2 gap-20 justify-items-center mb-30'>
                 <div className='max-w-xl text-[#081836] text-lg font-medium font-serif'>
                     <h2 className='text-2xl font-bold mb-5 text-[#081836]'>Tekirdağ Namık Kemal Üniversitesi</h2>
                     <p className='mb-3 text-[#081836]'>Bilgisayar Mühendisliği, 2021 - 2025</p>
