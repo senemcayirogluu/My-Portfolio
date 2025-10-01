@@ -1,4 +1,5 @@
 import React from 'react'
+import { skills } from '../constants/data'
 
 function Skill() {
   return (
@@ -6,66 +7,14 @@ function Skill() {
       <h1 className='text-[#bfbd2d] text-center mt-40 font-bold'>Yetenekler</h1>
       <div className='m-10 flex'>
         <div className="w-full max-w-md space-y-4 mt-5 flex-1 text-[#081836]">
-          <div className='mb-5'>
-            <p className="text-sm font-medium">HTML</p>
-            <div className="w-full bg-gray-200 rounded-full h-3">
-              <div className="bg-blue-500 h-3 rounded-full w-[85%]"></div>
+          {skills.map((skill) => (
+            <div className='mb-5' key={skill.id}>
+              <p className="text-sm font-medium">{skill.name}</p>
+              <div className="w-full bg-gray-200 rounded-full h-3">
+                <div className={`bg-${skill.color}-500 h-3 rounded-full w-[${skill.percentage}%]`}></div>
+              </div>
             </div>
-          </div>
-          <div className='mb-5'>
-            <p className="text-sm font-medium">CSS</p>
-            <div className="w-full bg-gray-200 rounded-full h-3">
-              <div className="bg-neutral-500 h-3 rounded-full w-[80%]"></div>
-            </div>
-          </div>
-          <div className='mb-5'> 
-            <p className="text-sm font-medium">Tailwind CSS</p>
-            <div className="w-full bg-gray-200 rounded-full h-3">
-              <div className="bg-amber-500 h-3 rounded-full w-[60%]"></div>
-            </div>
-          </div>
-          <div className='mb-5'>
-            <p className="text-sm font-medium">Bootstrap</p>
-            <div className="w-full bg-gray-200 rounded-full h-3">
-              <div className="bg-emerald-500 h-3 rounded-full w-[65%]"></div>
-            </div>
-          </div>
-          <div className='mb-5'>
-            <p className="text-sm font-medium">JavaScript</p>
-            <div className="w-full bg-gray-200 rounded-full h-3">
-              <div className="bg-fuchsia-500 h-3 rounded-full w-[70%]"></div>
-            </div>
-          </div>
-          <div className='mb-5'>
-            <p className="text-sm font-medium">TypeScript</p>
-            <div className="w-full bg-gray-200 rounded-full h-3">
-              <div className="bg-sky-500 h-3 rounded-full w-[30%]"></div>
-            </div>
-          </div>
-          <div className='mb-5'>
-            <p className="text-sm font-medium">React</p>
-            <div className="w-full bg-gray-200 rounded-full h-3">
-              <div className="bg-rose-500 h-3 rounded-full w-[85%]"></div>
-            </div>
-          </div>
-          <div className='mb-5'>
-            <p className="text-sm font-medium">Asp.Net Core</p>
-            <div className="w-full bg-gray-200 rounded-full h-3">
-              <div className="bg-indigo-500 h-3 rounded-full w-[40%]"></div>
-            </div>
-          </div>
-          <div className='mb-5'>
-            <p className="text-sm font-medium">MSSQL</p>
-            <div className="w-full bg-gray-200 rounded-full h-3">
-              <div className="bg-slate-500 h-3 rounded-full w-[80%]"></div>
-            </div>
-          </div>
-          <div className='mb-5'>
-            <p className="text-sm font-medium">PostgreSQL</p>
-            <div className="w-full bg-gray-200 rounded-full h-3">
-              <div className="bg-orange-500 h-3 rounded-full w-[65%]"></div>
-            </div>
-          </div>
+          ))}
         </div>
 
         <div className='mt-10 max-w-md text-[#081836] text-lg flex-1 ml-10 font-medium font-serif'>
