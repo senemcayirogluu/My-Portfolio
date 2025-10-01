@@ -2,6 +2,19 @@ import React from 'react'
 import { skills } from '../constants/data'
 
 function Skill() {
+  const colorMap = {
+    blue: 'bg-blue-500',
+    neutral: 'bg-neutral-500',
+    amber: 'bg-amber-500',
+    emerald: 'bg-emerald-500',
+    fuchsia: 'bg-fuchsia-500',
+    sky: 'bg-sky-500',
+    rose: 'bg-rose-500',
+    indigo: 'bg-indigo-500',
+    slate: 'bg-slate-500',
+    orange: 'bg-orange-500',
+  };
+
   return (
     <>
       <h1 className='text-[#bfbd2d] text-center mt-40 font-bold'>Yetenekler</h1>
@@ -11,7 +24,7 @@ function Skill() {
             <div className='mb-5' key={skill.id}>
               <p className="text-sm font-medium">{skill.name}</p>
               <div className="w-full bg-gray-200 rounded-full h-3">
-                <div className={`bg-${skill.color}-500 h-3 rounded-full w-[${skill.percentage}%]`}></div>
+                <div className={`${colorMap[skill.color]} h-3 rounded-full w-[${skill.percentage}%]`}></div>
               </div>
             </div>
           ))}

@@ -189,12 +189,14 @@ export const softSkills = [
 
 export const footerLinks = [
     {
+        id: 1,
         name: 'Linkedin',
         link: 'https://www.linkedin.com/in/senem-%C3%A7ay%C4%B1ro%C4%9Flu-811099297/',
         icon: '/src/assets/icons/linkedin.png',
         alt: 'linkedin'
     },
     {
+        id: 2,
         name: 'GitHub',
         link: 'https://github.com/senemcayirogluu',
         icon: '/src/assets/icons/github.png',
@@ -204,18 +206,21 @@ export const footerLinks = [
 
 export const footerContacts= [
     {
+        id: 1,
         type: 'email',
         value: 'senemcayiroglu@gmailcom',
         icon: '/src/assets/icons/email.png',
         alt: 'email'
     },
     {
+        id: 2,
         type: 'phone',
         value: '+90 539 465 02 52',
         icon: '/src/assets/icons/telephone.png',        
         alt: 'telephone'
     },
     {
+        id: 3,
         type: 'location',
         value: 'İstanbul/Türkiye',
         icon: '/src/assets/icons/gps.png',

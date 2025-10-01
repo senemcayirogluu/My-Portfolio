@@ -14,7 +14,7 @@ function Footer() {
 
         {footerContacts.map((footerContact) => (
 
-          <div className='flex items-center gap-2'><img src={footerContact.icon} alt={footerContact.alt} className='w-6 h-6' />{footerContact.value}</div>
+          <div className='flex items-center gap-2' key={footerContact.id}><img src={footerContact.icon} alt={footerContact.alt} className='w-6 h-6' />{footerContact.value}</div>
 
         ))}
 
