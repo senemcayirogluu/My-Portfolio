@@ -145,7 +145,7 @@ export const skills = [
 ]
 
 export const vision = {
-    image: '/src/assets/photos/cv_foto.jpeg',
+    image: '/photos/cv_foto.jpeg',
     alt: 'senem_photo',
     title: 'Vizyon',
     description: 'Yenilikçi ve etkili yazılım çözümleri üreterek, teknoloji alanında sürekli öğrenen ve katkı sağlayan bir profesyonel olmak.'
@@ -192,14 +192,14 @@ export const footerLinks = [
         id: 1,
         name: 'Linkedin',
         link: 'https://www.linkedin.com/in/senem-%C3%A7ay%C4%B1ro%C4%9Flu-811099297/',
-        icon: '/src/assets/icons/linkedin.png',
+        icon: '/icons/linkedin.png',
         alt: 'linkedin'
     },
     {
         id: 2,
         name: 'GitHub',
         link: 'https://github.com/senemcayirogluu',
-        icon: '/src/assets/icons/github.png',
+        icon: '/icons/github.png',
         alt: 'github'
     },
 ]
@@ -209,21 +209,21 @@ export const footerContacts= [
         id: 1,
         type: 'email',
         value: 'senemcayiroglu@gmailcom',
-        icon: '/src/assets/icons/email.png',
+        icon: '/icons/email.png',
         alt: 'email'
     },
     {
         id: 2,
         type: 'phone',
         value: '+90 539 465 02 52',
-        icon: '/src/assets/icons/telephone.png',        
+        icon: '/icons/telephone.png',        
         alt: 'telephone'
     },
     {
         id: 3,
         type: 'location',
         value: 'İstanbul/Türkiye',
-        icon: '/src/assets/icons/gps.png',
+        icon: '/icons/gps.png',
         alt: 'gps'        
     },
 ]

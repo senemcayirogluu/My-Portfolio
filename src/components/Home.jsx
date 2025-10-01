@@ -1,5 +1,5 @@
 import React from 'react'
-import { vision, aboutMe, softSkills } from '../constants/data'
+import { vision, aboutMe, softSkills } from '../../public/constants/data'
 
 function Home() {
     return (

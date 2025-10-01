@@ -1,5 +1,5 @@
 import React from 'react'
-import { projects } from '../constants/data'
+import { projects } from '../../public/constants/data'
 
 function Project() {
   return (

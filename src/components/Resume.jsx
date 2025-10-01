@@ -1,5 +1,5 @@
 import React from 'react'
-import { resume } from '../constants/data'
+import { resume } from '../../public/constants/data'
 
 function Resume() {
     return (

@@ -1,5 +1,5 @@
 import React from 'react'
-import { educations } from '../constants/data'
+import { educations } from '../../public/constants/data'
 
 function Education() {
     return (

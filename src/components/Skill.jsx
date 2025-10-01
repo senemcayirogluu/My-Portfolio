@@ -1,5 +1,5 @@
 import React from 'react'
-import { skills } from '../constants/data'
+import { skills } from '../../public/constants/data'
 
 function Skill() {
   const colorMap = {

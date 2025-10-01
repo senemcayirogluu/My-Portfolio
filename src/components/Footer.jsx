@@ -1,5 +1,5 @@
 import React from 'react'
-import { footerLinks, footerContacts } from '../constants/data'
+import { footerLinks, footerContacts } from '../../public/constants/data'
 
 function Footer() {
   return (
@@ -18,7 +18,7 @@ function Footer() {
 
         ))}
 
-        <a href="/public/senem_cayiroglu_cv.pdf" download="Senem-Cayiroglu-CV.pdf" className='border-2 border-white rounded-lg p-2 hover:bg-white hover:text-gray-500 self-start sm:self-center'>Özgeçmişi indir</a>
+        <a href="/senem_cayiroglu_cv.pdf" download="Senem-Cayiroglu-CV.pdf" className='border-2 border-white rounded-lg p-2 hover:bg-white hover:text-gray-500 self-start sm:self-center'>Özgeçmişi indir</a>
 
       </div>
     </footer>

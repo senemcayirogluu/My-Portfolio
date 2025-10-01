@@ -1,5 +1,5 @@
 import React from 'react'
-import { experiences } from '../constants/data'
+import { experiences } from '../../public/constants/data'
 
 function Experience() {
     return (
