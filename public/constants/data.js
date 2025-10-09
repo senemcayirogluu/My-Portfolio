@@ -85,61 +85,61 @@ export const skills = [
     {
         id: 1,
         name: 'HTML',
-        percentage: 85,
+        percentage: 'w-[85%]',
         color: 'blue'
     },
     {
         id: 2,
         name: 'CSS',
-        percentage: 80,
+        percentage: 'w-[80%]',
         color: 'neutral'
     },
     {
         id: 3,
         name: 'Tailwind CSS',
-        percentage: 60,
+        percentage: 'w-[60%]',
         color: 'amber'
     },
     {
         id: 4,
         name: 'Bootstrap',
-        percentage: 65,
+        percentage: 'w-[65%]',
         color: 'emerald'
     },
     {
         id: 5,
         name: 'JavaScript',
-        percentage: 70,
+        percentage: 'w-[70%]',
         color: 'fuchsia'
     },
     {
         id: 6,
         name: 'TypeScript',
-        percentage: 30,
+        percentage: 'w-[30%]',
         color: 'sky'
     },
     {
         id: 7,
         name: 'React',
-        percentage: 85,
+        percentage: 'w-[85%]',
         color: 'rose'
     },
     {
         id: 8,
         name: 'Asp.Net Core',
-        percentage: 40,
+        percentage: 'w-[40%]',
         color: 'indigo'
     },
     {
         id: 9,
         name: 'MSSQL',
-        percentage: 80,
+        percentage: 'w-[80%]',
         color: 'slate'
     },
     {
         id: 10,
         name: 'PostgreSQL',
-        percentage: 65,
+        percentage: 'w-[65%]',
         color: 'orange'
     },
 ]

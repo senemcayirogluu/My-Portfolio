@@ -24,7 +24,7 @@ function Skill() {
             <div className='mb-5' key={skill.id}>
               <p className="text-sm font-medium">{skill.name}</p>
               <div className="w-full bg-gray-200 rounded-full h-3">
-                <div className={`${colorMap[skill.color]} h-3 rounded-full w-[${skill.percentage}%]`}></div>
+                <div className={`${colorMap[skill.color]} h-3 rounded-full ${skill.percentage}`}></div>
               </div>
             </div>
           ))}
