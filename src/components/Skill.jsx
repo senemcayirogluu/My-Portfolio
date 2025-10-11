@@ -1,7 +1,9 @@
 import React from 'react'
-import { skills } from '../../public/constants/data'
+import { useI18nData } from "../i18n/i18n";
 
 function Skill() {
+  const { skills, skillsDescription } = useI18nData();
+
   const colorMap = {
     blue: 'bg-blue-500',
     neutral: 'bg-neutral-500',
@@ -17,7 +19,7 @@ function Skill() {
 
   return (
     <>
-      <h1 className='text-[#bfbd2d] text-center mt-40 font-bold'>Yetenekler</h1>
+      <h1 className='text-[#bfbd2d] text-center mt-40 font-bold'>{skillsDescription.description.length > 0 ? (skillsDescription.description.includes("develop") ? "Skills" : "Yetenekler") : ""}</h1>
       <div className='m-10 flex'>
         <div className="w-full max-w-md space-y-4 mt-5 flex-1 text-[#081836]">
           {skills.map((skill) => (
@@ -31,7 +33,7 @@ function Skill() {
         </div>
 
         <div className='mt-10 max-w-md text-[#081836] text-lg flex-1 ml-10 font-medium font-serif'>
-          <p>Genel olarak front-end alanında daha deneyimli olup, ağırlıklı olarak React ile proje geliştiriyorum. Bunun yanı sıra, back-end tarafında ASP.NET Core teknolojisiyle kendimi geliştirmeye devam ediyor ve full-stack becerilerimi güçlendirmeyi hedefliyorum. </p>
+          <p>{skillsDescription.description}</p>
         </div>
 
       </div>
@@ -40,3 +42,4 @@ function Skill() {
 }
 
 export default Skill
+

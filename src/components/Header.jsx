@@ -1,8 +1,10 @@
 import React, { useState } from 'react'
 import { Link } from 'react-router-dom'
+import { useLanguage } from '../context/LanguageContext';
 
 function Header() {
     const [openNavigation, setOpenNavigation] = useState(false);
+    const { toggleLanguage, language } = useLanguage();
 
     const toggleNavigation = () => {
         setOpenNavigation(prevOpenNavigation => !prevOpenNavigation);
@@ -13,35 +15,39 @@ function Header() {
         bg-gray-500 p-8 flex items-center justify-between rounded-l fixed top-0 w-full z-10'>
 
             <Link to="/">
-                <h3 className="text-[#081836] font-sans text-3xl font-bold">
-                    Senem Çayıroğlu
+                <h3 className="font-sans text-2xl font-bold bg-gradient-to-r from-[#cd0c0c] to-[#f8f660] bg-clip-text text-transparent">
+                    {language === "tr" ? "Merhaba, ben Senem!" : "Hi, I'm Senem!"}
                 </h3>
             </Link>
 
             <div className="flex items-center font-mono">
 
+                <div className={`mr-4 ${openNavigation ? 'block' : 'hidden'} sm:flex`}>
+                    <button onClick={toggleLanguage} className="rounded cursor-pointer flex items-start"><img src="/icons/translate_icon.png" alt="translate" className='w-6 h-6 mr-2' /> {language === "tr" ? "English" : "Türkçe"}</button>
+                </div>
+
                 <nav className={`flex flex-col sm:flex-row sm:items-center sm:mr-4
                 ${openNavigation ? 'block' : 'hidden'} sm:flex`}>
                     <div className="max-w-xs mr-5">
-                        <Link to="/skill">yetenek</Link>
+                        <Link to="/skill">{language === "en" ? "skill" : "yetenek"}</Link>
                     </div>
                     <div className="max-w-xs mr-5">
-                        <Link to="/education">eğitim</Link>
+                        <Link to="/education">{language === "en" ? "education" : "eğitim"}</Link>
                     </div>
                     <div className="max-w-xs mr-5">
-                        <Link to="/experience">deneyim</Link>
+                        <Link to="/experience">{language === "en" ? "experience" : "deneyim"}</Link>
                     </div>
                     <div className="max-w-xs mr-5">
-                        <Link to="/project">proje</Link>
+                        <Link to="/project">{language === "en" ? "project" : "proje"}</Link>
                     </div>
-                    <div className="max-w-xs">
-                        <Link to="/resume">özgeçmiş</Link>
+                    <div className="max-w-xs mr-5">
+                        <Link to="/resume">{language === "en" ? "resume" : "özgeçmiş"}</Link>
                     </div>
                 </nav>
 
                 <img
                     className='sm:hidden w-10 h-10 cursor-pointer'
-                    src='/src/assets/icons/main_menu.png'
+                    src='/public/icons/main_menu.png'
                     alt='main menu icon'
                     onClick={toggleNavigation}
                 />

@@ -1,3 +1,4 @@
+import { LanguageProvider } from "./context/LanguageContext";
 import { Route, Routes } from 'react-router-dom'
 import './App.css'
 import Header from './components/Header'
@@ -8,9 +9,10 @@ import Experience from './components/Experience'
 import Resume from './components/Resume'
 import Project from './components/Project'
 import Footer from './components/Footer'
+
 function App() {
   return (
-    <>
+    <LanguageProvider>
       <Header />
       <Routes>
         <Route path="/" element={<Home />} />
@@ -21,7 +23,7 @@ function App() {
         <Route path="/resume" element={<Resume />} />
       </Routes>
       <Footer />
-    </>
+    </LanguageProvider>
   )
 }
 

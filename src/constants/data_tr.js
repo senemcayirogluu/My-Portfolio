@@ -4,7 +4,7 @@ export const educations = [
         title: 'Tekirdağ Namık Kemal Üniversitesi',
         subtitle: 'Bilgisayar Mühendisliği,',
         date: '2021 - 2025',
-        description: 'Tekirdağ Namık Kemal Üniversitesi Bilgisayar Mühendisliği bölümünden 3,31 ortalama ile mezun oldum.'
+        description: 'Tekirdağ Namık Kemal Üniversitesi Bilgisayar Mühendisliği bölümünden 3.31 ortalama ile mezun oldum.'
     },
     {
         id: 2,
@@ -22,7 +22,7 @@ export const experiences = [
         location: 'Tekirdağ',
         subtitle: 'Yaz Stajı',
         date: 'Temmuz 2025 - Eylül 2025',
-        description: 'Zorunlu yaz stajımın kalan kısmını tamamladım. Burada back-end alanında Asp.Net teknolojileri kullandım. CRUD işlemleri, SignalR ile dinamik veri işlemleri gerçekleştirdim. MSSQL veritabanı kullandım.'
+        description: 'Zorunlu yaz stajımın kalan kısmını tamamladım. Burada back-end alanında Asp.Net Core 8 kullandım. CRUD işlemleri, SignalR ile dinamik veri işlemleri gerçekleştirdim. MSSQL veritabanı kullandım.'
     },
     {
         id: 2,
@@ -46,7 +46,7 @@ export const projects = [
     {
         id: 1,
         title: 'Book Trading',
-        description: 'İkinci el kitap satışı ve takası web sitesi. Bu projede React, Java, Spring Boot, PostgreSQL, MongoDB, Docker teknolojileri kullanıldı. Burada React ile projenin front-end kısmı ben tarafından geliştirildi, burada hiçbir hazır görsel, bootstrap/mui vb. kullanılmadı. Detaylı bilgiye Github linkinden ulaşabilirsiniz.',
+        description: 'İkinci el kitap satışı ve takası web sitesi. Bu projede React, Java, Spring Boot, PostgreSQL, MongoDB, Docker teknolojileri kullanıldı. Burada React ile projenin front-end kısmı ben tarafından geliştirildi. Detaylı bilgiye Github linkinden ulaşabilirsiniz.',
         link: 'https://github.com/AybukeNr/BookTrading/tree/origin',
         linkBtn: 'Book Trading Github Linki'
     },
@@ -69,7 +69,7 @@ export const projects = [
 export const resume = [
     {
         id: 1,
-        description: '02.02.2003 tarihinde İstanbul\'da doğdum. İstanbul\'da yaşıyorum. Orduluyum. Halime Bulduk İlkokulu, Akçansa Fatih Sultan Mehmet Ortaokulu, Büyükçekmece Atatürk Anadolu Lisesi ve son olarak Tekirdağ Namık Kemal Üniversitesi Bilgisayar Mühendisliği lisans programından mezun oldum.'
+        description: 'Adım Senem Çayıroğlu. 2 Şubat 2003 tarihinde İstanbul\'da doğdum. İstanbul\'da yaşıyorum. Orduluyum. Halime Bulduk İlkokulu, Akçansa Fatih Sultan Mehmet Ortaokulu, Büyükçekmece Atatürk Anadolu Lisesi ve son olarak Tekirdağ Namık Kemal Üniversitesi Bilgisayar Mühendisliği lisans programından mezun oldum.'
     },
     {
         id: 2,
@@ -77,7 +77,7 @@ export const resume = [
     },
     {
         id: 3,
-        description: 'B2 seviyesinde İngilizce biliyorum. Yeni diller, tarihler, kültürler öğrenmeyi ve deneyimlemeyi seviyorum.'
+        description: 'B2 seviyesinde İngilizce biliyorum. Farklı diller, tarihler, kültürler öğrenmeyi ve deneyimlemeyi seviyorum.'
     },
 ]
 
@@ -144,11 +144,16 @@ export const skills = [
     },
 ]
 
+export const skillsDescription = {
+    description: 'Genel olarak front-end alanında daha deneyimli olup, ağırlıklı olarak React ile proje geliştiriyorum. Bunun yanı sıra, back-end tarafında ASP.NET Core teknolojisiyle kendimi geliştirmeye devam ediyor ve full-stack becerilerimi güçlendirmeyi hedefliyorum.'
+}
+
 export const vision = {
     image: '/photos/cv_foto.jpeg',
     alt: 'senem_photo',
     title: 'Vizyon',
-    description: 'Yenilikçi ve etkili yazılım çözümleri üreterek, teknoloji alanında sürekli öğrenen ve katkı sağlayan bir profesyonel olmak.'
+    description: 'Yenilikçi ve etkili yazılım çözümleri üreterek, teknoloji alanında sürekli öğrenen ve katkı sağlayan bir profesyonel olmak.',
+    icon: '/icons/web-development.png',
 }
 
 export const aboutMe = {
@@ -217,13 +222,19 @@ export const footerContacts= [
         type: 'phone',
         value: '+90 539 465 02 52',
         icon: '/icons/telephone.png',        
-        alt: 'telephone'
+        alt: 'phone'
     },
     {
         id: 3,
         type: 'location',
         value: 'İstanbul/Türkiye',
-        icon: '/icons/gps.png',
-        alt: 'gps'        
+        icon: '/icons/location.png',
+        alt: 'location'        
     },
 ]
+
+export const footerCV = {
+    text: 'Özgeçmişi indir',
+    link: '/cvs/senem_cayiroglu_cv_tr.pdf',
+    description: 'Tüm Hakları Saklıdır. | Senem Çayıroğlu tarafından oluşturuldu.'
+}

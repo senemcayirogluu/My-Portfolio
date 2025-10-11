@@ -1,10 +1,12 @@
 import React from 'react'
-import { experiences } from '../../public/constants/data'
+import { useI18nData } from "../i18n/i18n";
 
 function Experience() {
+    const { experiences } = useI18nData();
+
     return (
         <>
-            <h1 className='text-[#bfbd2d] text-center mt-40 font-bold'>Deneyimler</h1>
+            <h1 className='text-[#bfbd2d] text-center mt-40 font-bold'>{experiences.length > 0 ? (experiences[0].subtitle.includes("Internship") ? "Experiences" : "Deneyimler") : ""}</h1>
             <div className='m-10 grid grid-cols-1 md:grid-cols-2 gap-20 justify-items-center'>
                 {experiences.map((experience) => (
                     <div className='max-w-xl text-[#081836] text-lg font-medium font-serif' key={experience.id}>
