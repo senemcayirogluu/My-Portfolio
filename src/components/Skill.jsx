@@ -20,8 +20,8 @@ function Skill() {
   return (
     <>
       <h1 className='text-[#bfbd2d] text-center mt-40 font-bold'>{skillsDescription.description.length > 0 ? (skillsDescription.description.includes("develop") ? "Skills" : "Yetenekler") : ""}</h1>
-      <div className='m-10 flex'>
-        <div className="w-full max-w-md space-y-4 mt-5 flex-1 text-[#081836]">
+      <div className='m-10 grid grid-cols-1 md:grid-cols-2 gap-5 justify-items-center'>
+        <div className="w-full max-w-md space-y-4 mt-5 text-[#081836]">
           {skills.map((skill) => (
             <div className='mb-5' key={skill.id}>
               <p className="text-sm font-medium">{skill.name}</p>
@@ -32,7 +32,7 @@ function Skill() {
           ))}
         </div>
 
-        <div className='mt-10 max-w-md text-[#081836] text-lg flex-1 ml-10 font-medium font-serif'>
+        <div className='mt-10 max-w-md text-[#cd0c0c] text-lg font-medium font-serif border-2 border-[#f8f660] hover:border-[#cd0c0c] rounded-2xl p-5 border-y-inherit'>
           <p>{skillsDescription.description}</p>
         </div>
 

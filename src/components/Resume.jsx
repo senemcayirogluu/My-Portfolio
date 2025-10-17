@@ -11,7 +11,7 @@ function Resume() {
                 {resume.map((item) => (
                     <p key={item.id}>{item.description}</p>
                 ))}
-                <p className='mt-5 font-bold'>{resume.length > 0 ? (resume[0].description.includes("School") ? "You can contact me for more information." : "Daha fazla bilgi için iletişime geçebilirsiniz.") : ""}</p>
+                <p className='mt-5 font-bold bg-gradient-to-r from-[#cd0c0c] to-[#f8f660] bg-clip-text text-transparent'>{resume.length > 0 ? (resume[0].description.includes("School") ? "You can contact me for more information." : "Daha fazla bilgi için iletişime geçebilirsiniz.") : ""}</p>
             </div>
         </>
     )

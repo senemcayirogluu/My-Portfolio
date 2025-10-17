@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import React, { useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useLanguage } from '../context/LanguageContext';
 
@@ -8,6 +8,11 @@ function Header() {
 
     const toggleNavigation = () => {
         setOpenNavigation(prevOpenNavigation => !prevOpenNavigation);
+    };
+
+    const handleClick = () => {
+        if (!openNavigation) return;
+        setOpenNavigation(false);
     };
 
     return (
@@ -22,12 +27,15 @@ function Header() {
 
             <div className="flex items-center font-mono">
 
-                <div className={`mr-4 ${openNavigation ? 'block' : 'hidden'} sm:flex`}>
+                <div className={`mr-4 ${openNavigation ? 'hidden' : 'flex'} sm:flex`}>
                     <button onClick={toggleLanguage} className="rounded cursor-pointer flex items-start"><img src="/icons/translate_icon.png" alt="translate" className='w-6 h-6 mr-2' /> {language === "tr" ? "English" : "Türkçe"}</button>
                 </div>
 
-                <nav className={`flex flex-col sm:flex-row sm:items-center sm:mr-4
-                ${openNavigation ? 'block' : 'hidden'} sm:flex`}>
+                <nav
+                    onClick={handleClick}
+                    className={`block relative ${openNavigation ? 'lg:flex' : 'hidden'
+                        } sm:flex`}
+                >
                     <div className="max-w-xs mr-5">
                         <Link to="/skill">{language === "en" ? "skill" : "yetenek"}</Link>
                     </div>
@@ -46,7 +54,7 @@ function Header() {
                 </nav>
 
                 <img
-                    className='sm:hidden w-10 h-10 cursor-pointer'
+                    className='lg:hidden w-10 h-10 cursor-pointer'
                     src='/public/icons/main_menu.png'
                     alt='main menu icon'
                     onClick={toggleNavigation}
