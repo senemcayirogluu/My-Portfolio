@@ -32,8 +32,8 @@ function Skill() {
           ))}
         </div>
 
-        <div className='mt-10 max-w-md text-[#cd0c0c] text-lg font-medium font-serif border-2 border-[#f8f660] hover:border-[#cd0c0c] rounded-2xl p-5 border-y-inherit'>
-          <p>{skillsDescription.description}</p>
+        <div className='mt-10'>
+          <p className='max-w-md font-medium font-serif text-lg p-5 border-2 text-[#cd0c0c] border-[#f8f660] hover:border-[#cd0c0c] rounded-2xl border-x-inherit'>{skillsDescription.description}</p>
         </div>
 
       </div>
