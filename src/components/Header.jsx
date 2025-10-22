@@ -1,10 +1,27 @@
-import React, { useRef, useState } from 'react'
+import React, { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useLanguage } from '../context/LanguageContext';
 
 function Header() {
     const [openNavigation, setOpenNavigation] = useState(false);
     const { toggleLanguage, language } = useLanguage();
+    const [navbarScrolled, setNavbarScrolled] = useState(false);
+
+    useEffect(() => {
+        const handleScroll = () => {
+            if (window.scrollY > 50) {
+                setNavbarScrolled(true);
+            } else {
+                setNavbarScrolled(false);
+            }
+        };
+
+        window.addEventListener('scroll', handleScroll);
+
+        return () => {
+            window.removeEventListener('scroll', handleScroll);
+        };
+    }, []);
 
     const toggleNavigation = () => {
         setOpenNavigation(prevOpenNavigation => !prevOpenNavigation);
@@ -16,8 +33,8 @@ function Header() {
     };
 
     return (
-        <div className='text-xl font-medium  text-white
-        bg-gray-500 p-8 flex items-center justify-between rounded-l fixed top-0 w-full z-10'>
+        <div className={`text-xl font-medium  text-white
+        bg-gray-500 p-8 flex items-center justify-between rounded-l fixed top-0 w-full z-10 left-0 transition-all duration-500 ${navbarScrolled ? "bg-gray-500 shadow-lg backdrop-blur-md" : "bg-gray-500/80 shadow-lg backdrop-blur-md"}`}>
 
             <Link to="/">
                 <h3 className="font-sans text-2xl font-bold bg-gradient-to-r from-[#cd0c0c] to-[#f8f660] bg-clip-text text-transparent">

@@ -16,7 +16,7 @@ function Education() {
                             <p>{education.description}</p>
                         </div>
                         {index < educations.length - 1 && (
-                                <div className="w-20 h-[5px] bg-gradient-to-r from-[#cd0c0c] to-[#f8f660] animate-pulse m-20"></div>
+                                <div key={index} className="w-20 h-[5px] bg-gradient-to-r from-[#cd0c0c] to-[#f8f660] animate-pulse m-20"></div>
                         )} 
                     </>
                 ))}

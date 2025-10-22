@@ -154,6 +154,7 @@ export const vision = {
     title: 'Vizyon',
     description: 'Yenilikçi ve etkili yazılım çözümleri üreterek, teknoloji alanında sürekli öğrenen ve katkı sağlayan bir profesyonel olmak.',
     icon: '/icons/web-development.png',
+    button: 'İletişime Geç!'
 }
 
 export const aboutMe = {

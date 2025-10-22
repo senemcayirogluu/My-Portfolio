@@ -154,6 +154,7 @@ export const vision = {
     title: 'Vision',
     description: 'To be a professional who constantly learns and contributes to the field of technology by producing innovative and effective software solutions.',
     icon: '/icons/web-development.png',
+    button: 'Contact Me!'
 }
 
 export const aboutMe = {

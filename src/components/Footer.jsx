@@ -5,7 +5,7 @@ function Footer() {
   const { footerLinks, footerContacts, footerCV } = useI18nData();
 
   return (
-    <footer className='bg-gray-500 text-white p-8 w-full'>
+    <footer className='bg-gray-500 text-white p-8 w-full' id='footer'>
       <div className='max-w-7xl mx-auto flex flex-col sm:flex-row sm:flex-wrap sm:justify-between gap-4'>
 
         {footerLinks.map((footerLink) => (

@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useEffect, useState } from 'react'
 import { useI18nData } from "../i18n/i18n";
 
 function Home() {
@@ -6,7 +6,7 @@ function Home() {
 
     return (
         <>
-            <div className='flex flex-col sm:flex-row items-start m-35 max-w-7xl mx-auto gap-10 p-10'>
+            <div className='flex flex-col sm:flex-row items-start m-35 max-w-7xl mx-auto gap-10 p-8'>
 
                 <img src={vision.icon} alt="web icon" className='absolute w-80 h-80 object-cover opacity-15 -z-10 pt-6 right-20 sm:right-35' />
 
@@ -23,6 +23,8 @@ function Home() {
                     <p className='max-w-md text-[#081836] text-lg'>
                         {vision.description}
                     </p>
+
+                    <a href="#footer" className='border-2 rounded-tr-xl p-3 bg-gradient-to-r from-[#cd0c0c] to-[#bfbd2d] hover:text-white self-start mt-15'>{vision.button}</a>
                 </div>
 
             </div>
