@@ -197,7 +197,7 @@ export const footerLinks = [
     {
         id: 1,
         name: 'Linkedin',
-        link: 'https://www.linkedin.com/in/senem-%C3%A7ay%C4%B1ro%C4%9Flu-811099297/',
+        link: 'https://www.linkedin.com/in/senemcayiroglu/',
         icon: '/icons/linkedin.png',
         alt: 'linkedin'
     },
