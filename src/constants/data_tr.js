@@ -46,7 +46,7 @@ export const projects = [
     {
         id: 1,
         title: 'Book Trading',
-        description: 'İkinci el kitap satışı ve takası web sitesi. Bu projede React, Java, Spring Boot, PostgreSQL, MongoDB, Docker teknolojileri kullanıldı. Burada React ile projenin front-end kısmı ben tarafından geliştirildi. Detaylı bilgiye Github linkinden ulaşabilirsiniz.',
+        description: 'İkinci el kitap satışı ve takası web sitesi. Bu projede React, Java, Spring Boot, PostgreSQL, MongoDB, Docker teknolojileri kullanıldı. Burada React ile projenin front-end kısmı ben tarafından geliştirildi. HTML, CSS, JavaScript, React, Formik, Yup, Bootstrap, Material-UI, Axios front-end kısmında kullanılan teknolojilerdir. Detaylı bilgiye Github linkinden ulaşabilirsiniz.',
         link: 'https://github.com/AybukeNr/BookTrading/tree/origin',
         linkBtn: 'Book Trading Github Linki'
     },
